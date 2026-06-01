@@ -1,7 +1,7 @@
 ﻿using Newtonsoft.Json.Linq;
 using SocketIOClient;
 
-namespace WebSocketPractice.Helpers;
+namespace WebSocketPractice.Extensions;
 
 public static class EventContextExtensions
 {
